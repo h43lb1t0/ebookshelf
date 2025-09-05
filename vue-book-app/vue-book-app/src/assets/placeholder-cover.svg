@@ -1,0 +1,17 @@
+<!-- src/assets/placeholder-cover.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f274a"></stop>
+      <stop offset="1" stop-color="#12162a"></stop>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#g)"></rect>
+  <g fill="#7c9cff" opacity="0.6">
+    <circle cx="60" cy="80" r="6"></circle>
+    <circle cx="110" cy="120" r="5"></circle>
+    <circle cx="340" cy="200" r="7"></circle>
+    <circle cx="260" cy="70" r="6"></circle>
+  </g>
+  <text x="200" y="300" text-anchor="middle" fill="#a9b1d6" font-family="Arial, Helvetica, sans-serif" font-size="20">No Cover</text>
+</svg>
